@@ -10,3 +10,41 @@ body {
   background: var(--bg);
   color: var(--text);
 }
+
+header {
+  padding: 1rem 2rem;
+}
+
+
+a {
+  color: #cdc6c6;
+  text-decoration: none;
+}
+
+button {
+  background: var(--accent);
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: transform 0.15s;
+}
+
+button:active {
+    transform: scale(0.8);
+}
+
+nav {
+    display: flex;
+    gap: 1.5rem;
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease, opacity 0.3s ease;    
+}
+
+/* JS adds this class */
+nav.open {
+    max-height:100px;
+    opacity: 1;
+}
